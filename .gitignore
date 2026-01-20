@@ -1,0 +1,49 @@
+**/venv/
+**/venv_musicnn/
+**/__pycache__/
+**/*.pyc
+**/*.pyo
+**/*.pyd
+**/.Python
+
+MODEL CACHES
+Runpod_Analyzer/model_cache/
+Runpod_Comfyui/ComfyUI/models/
+Runpod_Comfyui/ComfyUI/models/loras/
+Runpod_Comfyui/ComfyUI/models/checkpoints/
+Runpod_Comfyui/ComfyUI/models/vae/
+Runpod_Comfyui/ComfyUI/models/controlnet/
+Runpod_Comfyui/ComfyUI/models/embeddings/
+Runpod_Comfyui/ComfyUI/models/upscale_models/
+
+LOGS AND TEMP FILES
+*.log
+*.log.*
+**/jobs/
+**/output/
+**/temp/
+**/input/
+**/.env
+.env.local
+.env.*.local
+
+COMFYUI INPUT/OUTPUT
+Runpod_Comfyui/ComfyUI/input/
+Runpod_Comfyui/ComfyUI/output/
+
+SYSTEM FILES
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+._*
+
+CACHE AND BUILD
+**/.pytest_cache/
+**/.mypy_cache/
+**/.coverage
+**/htmlcov/
+**/dist/
+**/build/
+**/*.egg-info/

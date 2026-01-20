@@ -1,0 +1,36 @@
+{
+  "vram_allocations": {
+    "analyzer": {
+      "vram_gb": 2.0,
+      "description": "Librosa, Whisper model - 2GB VRAM (strict limit)"
+    },
+    "ollama": {
+      "vram_gb": 3.0,
+      "description": "Ollama LLM models - 3GB VRAM (strict limit)"
+    },
+    "comfyui": {
+      "vram_gb": 19.0,
+      "description": "ComfyUI - 19GB VRAM (strict limit)"
+    },
+    "videomaker": {
+      "vram_gb": "elastic",
+      "description": "VideoMaker - Uses ComfyUI VRAM allocation"
+    }
+  },
+  "worker_configurations": {
+    "comfyui_videomaker": {
+      "enabled_workers": ["comfyui", "videomaker"],
+      "description": "ComfyUI + VideoMaker configuration"
+    },
+    "comfyui_analyzer": {
+      "enabled_workers": ["comfyui", "analyzer"],
+      "description": "ComfyUI + Analyzer configuration"
+    },
+    "all": {
+      "enabled_workers": ["analyzer", "ollama", "comfyui", "videomaker"],
+      "description": "All workers enabled (default)"
+    }
+  },
+  "default_configuration": "all"
+}
+

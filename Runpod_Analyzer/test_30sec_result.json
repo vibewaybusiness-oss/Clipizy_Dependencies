@@ -1,0 +1,262 @@
+{
+  "status": "success",
+  "output": {
+    "track_summary": {
+      "duration_seconds": 30.98,
+      "tempo_bpm": 86.1,
+      "time_signature": "4/4",
+      "segments_count": 8,
+      "lyrics_segments_count": 4,
+      "short_text_summary": "Hip Hop Rap",
+      "segments_timing": {
+        "1": {
+          "start_sec": 2.02,
+          "end_sec": 2.02,
+          "duration": 0.0,
+          "energy": {
+            "rms_mean": 0,
+            "level": "low"
+          },
+          "section_type": "intro"
+        },
+        "2": {
+          "start_sec": 2.02,
+          "end_sec": 5.8,
+          "duration": 3.78,
+          "energy": {
+            "rms_mean": 0.002,
+            "level": "low"
+          },
+          "section_type": "verse"
+        },
+        "3": {
+          "start_sec": 5.8,
+          "end_sec": 7.96,
+          "duration": 2.16,
+          "energy": {
+            "rms_mean": 0.002,
+            "level": "low"
+          },
+          "section_type": "verse"
+        },
+        "4": {
+          "start_sec": 7.96,
+          "end_sec": 15.04,
+          "duration": 7.08,
+          "energy": {
+            "rms_mean": 0.005,
+            "level": "low"
+          },
+          "section_type": "verse"
+        },
+        "5": {
+          "start_sec": 15.04,
+          "end_sec": 18.6,
+          "duration": 3.56,
+          "energy": {
+            "rms_mean": 0.009,
+            "level": "low"
+          },
+          "section_type": "verse"
+        },
+        "6": {
+          "start_sec": 18.6,
+          "end_sec": 24.18,
+          "duration": 5.58,
+          "energy": {
+            "rms_mean": 0.007,
+            "level": "low"
+          },
+          "section_type": "verse"
+        },
+        "7": {
+          "start_sec": 24.18,
+          "end_sec": 27.7,
+          "duration": 3.52,
+          "energy": {
+            "rms_mean": 0.012,
+            "level": "low"
+          },
+          "section_type": "verse"
+        },
+        "8": {
+          "start_sec": 27.7,
+          "end_sec": 29.92,
+          "duration": 2.22,
+          "energy": {
+            "rms_mean": 0.011,
+            "level": "low"
+          },
+          "section_type": "outro"
+        }
+      }
+    },
+    "lyrics": [
+      {
+        "start_sec": 5.8,
+        "end_sec": 7.82,
+        "text": "this"
+      },
+      {
+        "start_sec": 15.04,
+        "end_sec": 15.54,
+        "text": "manifestation"
+      },
+      {
+        "start_sec": 24.18,
+        "end_sec": 24.76,
+        "text": "understood"
+      },
+      {
+        "start_sec": 29.92,
+        "end_sec": 30.44,
+        "text": "occupied,"
+      }
+    ],
+    "semantic_analysis": {
+      "primary_genre": "hip hop rap",
+      "mood": [
+        "neutral"
+      ],
+      "themes": [],
+      "narrative_pov": "third person"
+    },
+    "segment_analyses": [
+      {
+        "segment_number": 1,
+        "start_sec": 2.02,
+        "end_sec": 2.02,
+        "lyrics": "",
+        "section_type": "intro",
+        "music_features": {
+          "tempo_bpm": 0,
+          "energy_level": "low",
+          "spectral_brightness": "neutral",
+          "key": "C",
+          "beat_count": 0,
+          "character": "harmonic_dominant"
+        },
+        "rms_mean": 0
+      },
+      {
+        "segment_number": 2,
+        "start_sec": 2.02,
+        "end_sec": 5.8,
+        "lyrics": "",
+        "section_type": "verse",
+        "music_features": {
+          "tempo_bpm": 0.0,
+          "energy_level": "low",
+          "spectral_brightness": "neutral",
+          "key": "D#",
+          "beat_count": 0,
+          "character": "harmonic_dominant"
+        },
+        "rms_mean": 0.002385049359872937
+      },
+      {
+        "segment_number": 3,
+        "start_sec": 5.8,
+        "end_sec": 7.96,
+        "lyrics": "this",
+        "section_type": "verse",
+        "music_features": {
+          "tempo_bpm": 0.0,
+          "energy_level": "low",
+          "spectral_brightness": "neutral",
+          "key": "E",
+          "beat_count": 0,
+          "character": "harmonic_dominant"
+        },
+        "rms_mean": 0.002247892552986741
+      },
+      {
+        "segment_number": 4,
+        "start_sec": 7.96,
+        "end_sec": 15.04,
+        "lyrics": "",
+        "section_type": "verse",
+        "music_features": {
+          "tempo_bpm": 0.0,
+          "energy_level": "low",
+          "spectral_brightness": "neutral",
+          "key": "D#",
+          "beat_count": 0,
+          "character": "harmonic_dominant"
+        },
+        "rms_mean": 0.004603914450854063
+      },
+      {
+        "segment_number": 5,
+        "start_sec": 15.04,
+        "end_sec": 18.6,
+        "lyrics": "manifestation",
+        "section_type": "verse",
+        "music_features": {
+          "tempo_bpm": 0.0,
+          "energy_level": "low",
+          "spectral_brightness": "neutral",
+          "key": "E",
+          "beat_count": 0,
+          "character": "harmonic_dominant"
+        },
+        "rms_mean": 0.009425083175301552
+      },
+      {
+        "segment_number": 6,
+        "start_sec": 18.6,
+        "end_sec": 24.18,
+        "lyrics": "",
+        "section_type": "verse",
+        "music_features": {
+          "tempo_bpm": 0.0,
+          "energy_level": "low",
+          "spectral_brightness": "neutral",
+          "key": "D#",
+          "beat_count": 0,
+          "character": "harmonic_dominant"
+        },
+        "rms_mean": 0.007358395494520664
+      },
+      {
+        "segment_number": 7,
+        "start_sec": 24.18,
+        "end_sec": 27.7,
+        "lyrics": "understood",
+        "section_type": "verse",
+        "music_features": {
+          "tempo_bpm": 0.0,
+          "energy_level": "low",
+          "spectral_brightness": "neutral",
+          "key": "D#",
+          "beat_count": 0,
+          "character": "harmonic_dominant"
+        },
+        "rms_mean": 0.011855022050440311
+      },
+      {
+        "segment_number": 8,
+        "start_sec": 27.7,
+        "end_sec": 29.92,
+        "lyrics": "",
+        "section_type": "outro",
+        "music_features": {
+          "tempo_bpm": 0.0,
+          "energy_level": "low",
+          "spectral_brightness": "neutral",
+          "key": "D#",
+          "beat_count": 0,
+          "character": "harmonic_dominant"
+        },
+        "rms_mean": 0.011131227016448975
+      }
+    ],
+    "metadata": {
+      "analysis_id": "489cf40b-97fc-481c-80df-e919b4e8dd4b",
+      "timestamp": "2025-12-02T19:26:21.739761",
+      "audio_duration": 30.98190476190476,
+      "total_segments": 8
+    }
+  },
+  "job_dir": "/tmp/jobs/test-30sec-001"
+}

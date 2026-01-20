@@ -1,0 +1,53 @@
+{
+  "checkpoints": [
+    {
+      "name": "checkpoint_fp16.safetensors",
+      "hf_repo_id": "runwayml/stable-diffusion-v1-5",
+      "hf_filename": "v1-5-pruned.safetensors"
+    }
+  ],
+  "vae": [
+    {
+      "name": "vae-ft-mse-840000-ema-pruned.safetensors",
+      "hf_repo_id": "stabilityai/sd-vae-ft-mse",
+      "hf_filename": "vae-ft-mse-840000-ema-pruned.safetensors"
+    }
+  ],
+  "loras": [
+    {
+      "name": "example_lora.safetensors",
+      "hf_repo_id": "user/lora-repo",
+      "hf_filename": "lora.safetensors"
+    }
+  ],
+  "controlnet": [
+    {
+      "name": "controlnet_canny.safetensors",
+      "hf_repo_id": "lllyasviel/sd-controlnet-canny",
+      "hf_filename": "diffusion_pytorch_model.safetensors"
+    }
+  ]
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,108 @@
+{
+  "canvas": {
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "background": "black"
+  },
+  "scenes": [
+    {
+      "id": "scene_1",
+      "duration": 10,
+      "canvas": {
+        "width": 1920,
+        "height": 1080
+      },
+      "media_layers": [
+        {
+          "id": "bg",
+          "type": "video",
+          "src": "test_output/test_media/bg.mp4",
+          "start": 0,
+          "end": 10,
+          "fit": "cover",
+          "fade_in": 0.5,
+          "fade_out": 0.5
+        },
+        {
+          "id": "logo",
+          "type": "image",
+          "src": "test_output/test_media/logo.png",
+          "start": 1,
+          "end": 9,
+          "x": 50,
+          "y": 50,
+          "opacity": 0.9
+        },
+        {
+          "id": "greenscreen_person",
+          "type": "greenscreen_video",
+          "src": "test_output/test_media/person_green.mp4",
+          "start": 2,
+          "end": 9,
+          "chroma_key": {
+            "color": "0x00FF00",
+            "similarity": 0.12,
+            "blend": 0.0
+          }
+        },
+        {
+          "id": "headline",
+          "type": "text",
+          "text": "Hello world!",
+          "start": 1,
+          "end": 4,
+          "x": "(w-text_w)/2",
+          "y": "80",
+          "fontsize": 54,
+          "fontcolor": "white"
+        },
+        {
+          "id": "white_flash",
+          "type": "white_screen",
+          "start": 5,
+          "end": 5.5,
+          "fade_in": 0.1,
+          "fade_out": 0.1
+        }
+      ],
+      "audio_tracks": {
+        "music": [
+          {
+            "src": "test_output/test_media/bg.aac",
+            "start": 0,
+            "end": 10,
+            "volume": 0.7
+          }
+        ],
+        "voiceover": [
+          {
+            "src": "test_output/test_media/vo.aac",
+            "start": 1,
+            "end": 9,
+            "volume": 1.0
+          }
+        ],
+        "sound_effects": [
+          {
+            "src": "test_output/test_media/click.wav",
+            "start": 3,
+            "end": 3.4,
+            "volume": 1.0
+          }
+        ]
+      },
+      "subtitles": [
+        {
+          "start": 1,
+          "end": 3,
+          "text": "This is the intro"
+        }
+      ],
+      "transition_out": {
+        "type": "fade",
+        "duration": 1
+      }
+    }
+  ]
+}

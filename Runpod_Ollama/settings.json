@@ -1,0 +1,7 @@
+{
+  "gpu_0": {
+    "model_text_generator": {
+      "vram_per_instance_gb": 0.1
+    }
+  }
+}

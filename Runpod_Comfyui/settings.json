@@ -1,0 +1,13 @@
+{
+  "gpu_0": {
+    "model_pod_worker_image_generator": {
+      "vram_per_instance_gb": 0.1
+    },
+    "model_pod_worker_video_generator": {
+      "vram_per_instance_gb": 0.1
+    },
+    "model_image_generator": {
+      "vram_per_instance_gb": 0.1
+    }
+  }
+}

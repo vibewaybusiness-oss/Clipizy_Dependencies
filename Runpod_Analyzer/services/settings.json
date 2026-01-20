@@ -1,0 +1,7 @@
+{
+  "gpu_0": {
+    "model_audio_analyzer": {
+      "vram_per_instance_gb": 2.0
+    }
+  }
+}

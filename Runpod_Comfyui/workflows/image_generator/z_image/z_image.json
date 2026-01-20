@@ -1,0 +1,757 @@
+{
+  "3": {
+    "inputs": {
+      "seed": 992674079199380,
+      "steps": 4,
+      "cfg": 1,
+      "sampler_name": "euler",
+      "scheduler": "simple",
+      "denoise": 1,
+      "model": [
+        "75",
+        0
+      ],
+      "positive": [
+        "154",
+        0
+      ],
+      "negative": [
+        "157",
+        0
+      ],
+      "latent_image": [
+        "188",
+        0
+      ]
+    },
+    "class_type": "KSampler",
+    "_meta": {
+      "title": "KSampler"
+    }
+  },
+  "8": {
+    "inputs": {
+      "samples": [
+        "3",
+        0
+      ],
+      "vae": [
+        "161",
+        0
+      ]
+    },
+    "class_type": "VAEDecode",
+    "_meta": {
+      "title": "VAE Decode"
+    }
+  },
+  "60": {
+    "inputs": {
+      "filename_prefix": "ComfyUI",
+      "images": [
+        "8",
+        0
+      ]
+    },
+    "class_type": "SaveImage",
+    "_meta": {
+      "title": "Save Image"
+    }
+  },
+  "66": {
+    "inputs": {
+      "shift": 3,
+      "model": [
+        "162",
+        0
+      ]
+    },
+    "class_type": "ModelSamplingAuraFlow",
+    "_meta": {
+      "title": "ModelSamplingAuraFlow"
+    }
+  },
+  "75": {
+    "inputs": {
+      "strength": 1,
+      "model": [
+        "66",
+        0
+      ]
+    },
+    "class_type": "CFGNorm",
+    "_meta": {
+      "title": "CFGNorm"
+    }
+  },
+  "154": {
+    "inputs": {
+      "select": [
+        "163",
+        0
+      ],
+      "sel_mode": false,
+      "input1": [
+        "189:184",
+        0
+      ],
+      "input2": [
+        "342",
+        0
+      ],
+      "input3": [
+        "369",
+        0
+      ],
+      "input4": [
+        "317",
+        0
+      ],
+      "input5": [
+        "358",
+        0
+      ]
+    },
+    "class_type": "ImpactSwitch",
+    "_meta": {
+      "title": "Switch (Any)"
+    }
+  },
+  "157": {
+    "inputs": {
+      "select": [
+        "163",
+        0
+      ],
+      "sel_mode": false,
+      "input1": [
+        "189:187",
+        0
+      ],
+      "input2": [
+        "341",
+        0
+      ],
+      "input3": [
+        "368",
+        0
+      ],
+      "input4": [
+        "316",
+        0
+      ],
+      "input5": [
+        "357",
+        0
+      ]
+    },
+    "class_type": "ImpactSwitch",
+    "_meta": {
+      "title": "Switch (Any)"
+    }
+  },
+  "158": {
+    "inputs": {
+      "value": ""
+    },
+    "class_type": "PrimitiveStringMultiline",
+    "_meta": {
+      "title": "PROMPT INPUT"
+    }
+  },
+  "159": {
+    "inputs": {
+      "value": ""
+    },
+    "class_type": "PrimitiveStringMultiline",
+    "_meta": {
+      "title": "PROMPT OUTPUT"
+    }
+  },
+  "161": {
+    "inputs": {
+      "select": [
+        "163",
+        0
+      ],
+      "sel_mode": false,
+      "input1": [
+        "189:186",
+        0
+      ],
+      "input2": [
+        "343",
+        0
+      ],
+      "input3": [
+        "343",
+        0
+      ],
+      "input4": [
+        "343",
+        0
+      ],
+      "input5": [
+        "343",
+        0
+      ]
+    },
+    "class_type": "ImpactSwitch",
+    "_meta": {
+      "title": "Switch (Any)"
+    }
+  },
+  "162": {
+    "inputs": {
+      "select": [
+        "163",
+        0
+      ],
+      "sel_mode": false,
+      "input1": [
+        "189:182",
+        0
+      ],
+      "input2": [
+        "344",
+        0
+      ],
+      "input3": [
+        "344",
+        0
+      ],
+      "input4": [
+        "344",
+        0
+      ],
+      "input5": [
+        "359",
+        0
+      ]
+    },
+    "class_type": "ImpactSwitch",
+    "_meta": {
+      "title": "Switch (Any)"
+    }
+  },
+  "163": {
+    "inputs": {
+      "value": -1004384896730422
+    },
+    "class_type": "PrimitiveInt",
+    "_meta": {
+      "title": "SELECT WORKFLOW (1 - t2i, 2,3,4 l 2,3,4 - i2i:1,2,3 Refs l 5 - i2i Next Scene)"
+    }
+  },
+  "188": {
+    "inputs": {
+      "select": [
+        "163",
+        0
+      ],
+      "sel_mode": false,
+      "input1": [
+        "189:185",
+        0
+      ],
+      "input2": [
+        "345",
+        0
+      ],
+      "input3": [
+        "345",
+        0
+      ],
+      "input4": [
+        "345",
+        0
+      ],
+      "input5": [
+        "345",
+        0
+      ]
+    },
+    "class_type": "ImpactSwitch",
+    "_meta": {
+      "title": "Switch (Any)"
+    }
+  },
+  "208": {
+    "inputs": {
+      "image": "ComfyUI_00027_.png"
+    },
+    "class_type": "LoadImage",
+    "_meta": {
+      "title": "Load Image"
+    }
+  },
+  "223": {
+    "inputs": {
+      "image": "ComfyUI_00025_.png"
+    },
+    "class_type": "LoadImage",
+    "_meta": {
+      "title": "Load Image"
+    }
+  },
+  "224": {
+    "inputs": {
+      "image": "ComfyUI_00112_.png"
+    },
+    "class_type": "LoadImage",
+    "_meta": {
+      "title": "Load Image"
+    }
+  },
+  "305": {
+    "inputs": {
+      "upscale_method": "lanczos",
+      "megapixels": 1,
+      "image": [
+        "208",
+        0
+      ]
+    },
+    "class_type": "ImageScaleToTotalPixels",
+    "_meta": {
+      "title": "ImageScaleToTotalPixels"
+    }
+  },
+  "313": {
+    "inputs": {
+      "upscale_method": "lanczos",
+      "megapixels": 1,
+      "image": [
+        "223",
+        0
+      ]
+    },
+    "class_type": "ImageScaleToTotalPixels",
+    "_meta": {
+      "title": "ImageScaleToTotalPixels"
+    }
+  },
+  "316": {
+    "inputs": {
+      "prompt": [
+        "159",
+        0
+      ],
+      "image1": [
+        "313",
+        0
+      ],
+      "image2": [
+        "305",
+        0
+      ],
+      "image3": [
+        "365",
+        0
+      ]
+    },
+    "class_type": "TextEncodeQwenImageEditPlus",
+    "_meta": {
+      "title": "TextEncodeQwenImageEditPlus"
+    }
+  },
+  "317": {
+    "inputs": {
+      "prompt": [
+        "158",
+        0
+      ],
+      "image1": [
+        "313",
+        0
+      ],
+      "image2": [
+        "305",
+        0
+      ],
+      "image3": [
+        "365",
+        0
+      ]
+    },
+    "class_type": "TextEncodeQwenImageEditPlus",
+    "_meta": {
+      "title": "TextEncodeQwenImageEditPlus"
+    }
+  },
+  "335": {
+    "inputs": {
+      "lora_name": "Qwen-Image-Edit-Studio-Realism.safetensors",
+      "strength_model": 0.7,
+      "model": [
+        "337",
+        0
+      ]
+    },
+    "class_type": "LoraLoaderModelOnly",
+    "_meta": {
+      "title": "LoraLoaderModelOnly"
+    }
+  },
+  "336": {
+    "inputs": {
+      "lora_name": "Qwen-Image-Edit-Boring-Reality.safetensors",
+      "strength_model": 0.85,
+      "model": [
+        "335",
+        0
+      ]
+    },
+    "class_type": "LoraLoaderModelOnly",
+    "_meta": {
+      "title": "LoraLoaderModelOnly"
+    }
+  },
+  "337": {
+    "inputs": {
+      "lora_name": "Qwen-Image-Edit-InSubject.safetensors",
+      "strength_model": 0.7,
+      "model": [
+        "363",
+        0
+      ]
+    },
+    "class_type": "LoraLoaderModelOnly",
+    "_meta": {
+      "title": "LoraLoaderModelOnly"
+    }
+  },
+  "338": {
+    "inputs": {
+      "clip_name": "Qwen2.5-VL-7B-Instruct-fp8_scaled.safetensors",
+      "type": "qwen_image",
+      "device": "default"
+    },
+    "class_type": "CLIPLoader",
+    "_meta": {
+      "title": "Load CLIP"
+    }
+  },
+  "339": {
+    "inputs": {
+      "unet_name": "Qwen_image_edit_fp8_e4m3fn.safetensors",
+      "weight_dtype": "default"
+    },
+    "class_type": "UNETLoader",
+    "_meta": {
+      "title": "Load Diffusion Model"
+    }
+  },
+  "340": {
+    "inputs": {
+      "upscale_method": "lanczos",
+      "megapixels": 1,
+      "image": [
+        "223",
+        0
+      ]
+    },
+    "class_type": "ImageScaleToTotalPixels",
+    "_meta": {
+      "title": "ImageScaleToTotalPixels"
+    }
+  },
+  "341": {
+    "inputs": {
+      "prompt": [
+        "159",
+        0
+      ],
+      "clip": [
+        "338",
+        0
+      ],
+      "vae": [
+        "343",
+        0
+      ],
+      "image1": [
+        "313",
+        0
+      ]
+    },
+    "class_type": "TextEncodeQwenImageEditPlus",
+    "_meta": {
+      "title": "TextEncodeQwenImageEditPlus"
+    }
+  },
+  "342": {
+    "inputs": {
+      "prompt": [
+        "158",
+        0
+      ],
+      "clip": [
+        "338",
+        0
+      ],
+      "vae": [
+        "343",
+        0
+      ],
+      "image1": [
+        "313",
+        0
+      ]
+    },
+    "class_type": "TextEncodeQwenImageEditPlus",
+    "_meta": {
+      "title": "TextEncodeQwenImageEditPlus"
+    }
+  },
+  "343": {
+    "inputs": {
+      "vae_name": "Qwen_Image-VAE.safetensors"
+    },
+    "class_type": "VAELoader",
+    "_meta": {
+      "title": "Load VAE"
+    }
+  },
+  "344": {
+    "inputs": {
+      "lora_name": "Qwen-Image-Edit-Lightning-4steps-V1.0.safetensors",
+      "strength_model": 0.7,
+      "model": [
+        "336",
+        0
+      ]
+    },
+    "class_type": "LoraLoaderModelOnly",
+    "_meta": {
+      "title": "LoraLoaderModelOnly"
+    }
+  },
+  "345": {
+    "inputs": {
+      "pixels": [
+        "340",
+        0
+      ],
+      "vae": [
+        "343",
+        0
+      ]
+    },
+    "class_type": "VAEEncode",
+    "_meta": {
+      "title": "VAE Encode"
+    }
+  },
+  "348": {
+    "inputs": {
+      "lora_name": "Qwen-Image-Edit-Lightning-4steps-V1.0.safetensors",
+      "strength_model": 0.7,
+      "model": [
+        "339",
+        0
+      ]
+    },
+    "class_type": "LoraLoaderModelOnly",
+    "_meta": {
+      "title": "LoraLoaderModelOnly"
+    }
+  },
+  "357": {
+    "inputs": {
+      "prompt": "",
+      "image1": [
+        "223",
+        0
+      ],
+      "image2": [
+        "208",
+        0
+      ],
+      "image3": [
+        "224",
+        0
+      ]
+    },
+    "class_type": "TextEncodeQwenImageEditPlus",
+    "_meta": {
+      "title": "TextEncodeQwenImageEditPlus"
+    }
+  },
+  "358": {
+    "inputs": {
+      "prompt": "",
+      "image1": [
+        "223",
+        0
+      ],
+      "image2": [
+        "208",
+        0
+      ],
+      "image3": [
+        "224",
+        0
+      ]
+    },
+    "class_type": "TextEncodeQwenImageEditPlus",
+    "_meta": {
+      "title": "TextEncodeQwenImageEditPlus"
+    }
+  },
+  "359": {
+    "inputs": {
+      "lora_name": "Qwen-Image-Edit-Next-Scene-lora-v2-3000.safetensors",
+      "strength_model": 1,
+      "model": [
+        "348",
+        0
+      ]
+    },
+    "class_type": "LoraLoaderModelOnly",
+    "_meta": {
+      "title": "LoraLoaderModelOnly"
+    }
+  },
+  "363": {
+    "inputs": {
+      "lora_name": "Qwen-Image-Edit-Inpainting.safetensors",
+      "strength_model": 0.23,
+      "model": [
+        "339",
+        0
+      ]
+    },
+    "class_type": "LoraLoaderModelOnly",
+    "_meta": {
+      "title": "LoraLoaderModelOnly"
+    }
+  },
+  "365": {
+    "inputs": {
+      "upscale_method": "lanczos",
+      "megapixels": 1,
+      "image": [
+        "224",
+        0
+      ]
+    },
+    "class_type": "ImageScaleToTotalPixels",
+    "_meta": {
+      "title": "ImageScaleToTotalPixels"
+    }
+  },
+  "368": {
+    "inputs": {
+      "prompt": [
+        "159",
+        0
+      ],
+      "image1": [
+        "313",
+        0
+      ],
+      "image2": [
+        "305",
+        0
+      ]
+    },
+    "class_type": "TextEncodeQwenImageEditPlus",
+    "_meta": {
+      "title": "TextEncodeQwenImageEditPlus"
+    }
+  },
+  "369": {
+    "inputs": {
+      "prompt": [
+        "158",
+        0
+      ],
+      "image1": [
+        "313",
+        0
+      ],
+      "image2": [
+        "305",
+        0
+      ]
+    },
+    "class_type": "TextEncodeQwenImageEditPlus",
+    "_meta": {
+      "title": "TextEncodeQwenImageEditPlus"
+    }
+  },
+  "189:182": {
+    "inputs": {
+      "unet_name": "Z_image_turbo_fp8.safetensors",
+      "weight_dtype": "default"
+    },
+    "class_type": "UNETLoader",
+    "_meta": {
+      "title": "Load Diffusion Model"
+    }
+  },
+  "189:183": {
+    "inputs": {
+      "clip_name": "Qwen_3_4b.safetensors",
+      "type": "lumina2",
+      "device": "default"
+    },
+    "class_type": "CLIPLoader",
+    "_meta": {
+      "title": "Load CLIP"
+    }
+  },
+  "189:185": {
+    "inputs": {
+      "width": 608,
+      "height": 720,
+      "batch_size": 1
+    },
+    "class_type": "EmptySD3LatentImage",
+    "_meta": {
+      "title": "EmptySD3LatentImage"
+    }
+  },
+  "189:184": {
+    "inputs": {
+      "text": [
+        "158",
+        0
+      ],
+      "clip": [
+        "189:183",
+        0
+      ]
+    },
+    "class_type": "CLIPTextEncode",
+    "_meta": {
+      "title": "CLIP Text Encode (Positive Prompt)"
+    }
+  },
+  "189:187": {
+    "inputs": {
+      "text": [
+        "159",
+        0
+      ],
+      "clip": [
+        "189:183",
+        0
+      ]
+    },
+    "class_type": "CLIPTextEncode",
+    "_meta": {
+      "title": "CLIP Text Encode (Negative Prompt)"
+    }
+  },
+  "189:186": {
+    "inputs": {
+      "vae_name": "ae.safetensors"
+    },
+    "class_type": "VAELoader",
+    "_meta": {
+      "title": "Load VAE"
+    }
+  }
+}

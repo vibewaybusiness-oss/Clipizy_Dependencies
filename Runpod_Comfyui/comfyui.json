@@ -1,0 +1,321 @@
+{
+  "custom_nodes": [
+    {
+      "name": "ComfyUI-Manager",
+      "url": "https://github.com/Comfy-Org/ComfyUI-Manager"
+    },
+    {
+      "name": "ComfyUI-TeaCache",
+      "url": "https://github.com/welltop-cn/ComfyUI-TeaCache"
+    },
+    {
+      "name": "ComfyUI-RadialAttn",
+      "url": "https://github.com/kijai/ComfyUI-RadialAttn"
+    },
+    {
+      "name": "ComfyUI-MelBandRoFormer",
+      "url": "https://github.com/kijai/ComfyUI-MelBandRoFormer"
+    }
+  ],
+  "models": {
+    "checkpoints": {
+      "Wan2_2-TI2V-5B-Turbo_fp16.safetensors": {
+        "name": "Wan2_2-TI2V-5B-Turbo_fp16.safetensors",
+        "url": "https://huggingface.co/Kijai/WanVideo_comfy/resolve/main/Wan22-Turbo/Wan2_2-TI2V-5B-Turbo_fp16.safetensors"
+      },
+      "ltx-2-19b-dev-fp8": {
+        "name": "ltx-2-19b-dev-fp8.safetensors",
+        "url": ""
+      },
+      "ltx-2-19b-distilled-fp8": {
+        "name": "ltx-2-19b-distilled-fp8.safetensors",
+        "url": ""
+      }
+    },
+    "vae": {
+      "Qwen_Image-VAE.safetensors": {
+        "name": "Qwen_Image-VAE.safetensors",
+        "url": "https://huggingface.co/QuantStack/Qwen-Image-Edit-GGUF/resolve/5cf642dd2b94af2a558ec06a9dde255c673e1fdf/VAE/Qwen_Image-VAE.safetensors"
+      },
+      "ae.safetensors": {
+        "name": "ae.safetensors",
+        "url": "https://huggingface.co/Comfy-Org/z_image_turbo/resolve/main/split_files/vae/ae.safetensors"
+      },
+      "Wan2_2_VAE_bf16.safetensors": {
+        "name": "Wan2_2_VAE_bf16.safetensors",
+        "url": "https://huggingface.co/Kijai/WanVideo_comfy/resolve/main/Wan2_2_VAE_bf16.safetensors"
+      },
+      "Wan2_1_VAE_bf16.safetensors": {
+        "name": "Wan2_1_VAE_bf16.safetensors",
+        "url": "https://huggingface.co/Comfy-Org/Wan_2.1_ComfyUI_repackaged/resolve/main/split_files/vae/wan_2.1_vae.safetensors"
+      },
+      "hunyuanvideo15_vae_fp16": {
+        "name": "hunyuanvideo15_vae_fp16.safetensors",
+        "url": ""
+      },
+      "UltraFlux-v1_VAE": {
+        "name": "UltraFlux-v1_VAE.safetensors",
+        "url": ""
+      }
+    },
+    "loras": {
+      "Qwen-Image-Edit-Lightning-4steps-V1.0.safetensors": {
+        "name": "Qwen-Image-Edit-Lightning-4steps-V1.0.safetensors",
+        "url": "https://huggingface.co/lightx2v/Qwen-Image-Lightning/resolve/main/Qwen-Image-Edit-Lightning-4steps-V1.0.safetensors"
+      },
+      "Qwen-Image-Edit-Next-Scene-lora-v2-3000.safetensors": {
+        "name": "Qwen-Image-Edit-Next-Scene-lora-v2-3000.safetensors",
+        "url": "https://huggingface.co/lovis93/next-scene-qwen-image-lora-2509/resolve/main/next-scene_lora-v2-3000.safetensors"
+      },
+      "Qwen-Image-Edit-Studio-Realism.safetensors": {
+        "name": "Qwen-Image-Edit-Studio-Realism.safetensors",
+        "url": "https://huggingface.co/flymy-ai/qwen-image-realism-lora/resolve/main/flymy_realism.safetensors"
+      },
+      "Qwen-Image-Edit-Boring-Reality.safetensors": {
+        "name": "Qwen-Image-Edit-Boring-Reality.safetensors",
+        "url": "https://civitai.com/api/download/models/2181911?type=Model&format=SafeTensor"
+      },
+      "Qwen-Image-Edit-InSubject.safetensors": {
+        "name": "Qwen-Image-Edit-InSubject.safetensors",
+        "url": "https://huggingface.co/peteromallet/Qwen-Image-Edit-InSubject/resolve/main/InSubject-0.5.safetensors"
+      },
+      "Qwen-Image-Edit-Inpainting.safetensors": {
+        "name": "Qwen-Image-Edit-Inpainting.safetensors",
+        "url": "https://huggingface.co/ostris/qwen_image_edit_inpainting/resolve/main/qwen_image_edit_inpainting.safetensors"
+      },
+      "Wan2_2_FastWanFullAttn_lora_rank_128_bf16.safetensors": {
+        "name": "Wan2_2_FastWanFullAttn_lora_rank_128_bf16.safetensors",
+        "url": "https://huggingface.co/Kijai/WanVideo_comfy/resolve/main/FastWan/Wan2_2_5B_FastWanFullAttn_lora_rank_128_bf16.safetensors"
+      },
+      "Wan21_T2V_14B_lightx2v_cfg_step_distill_lora_rank32": {
+        "name": "Wan21_T2V_14B_lightx2v_cfg_step_distill_lora_rank32.safetensors",
+        "url": ""
+      },
+      "Flux-Digital_Impressionist": {
+        "name": "Flux-Digital_Impressionist.safetensors",
+        "url": ""
+      },
+      "Wan2.2-Lightning_I2V-A14B-4steps-lora_LOW_fp16": {
+        "name": "Wan2.2-Lightning_I2V-A14B-4steps-lora_LOW_fp16.safetensors",
+        "url": ""
+      },
+      "Wan2.2-Lightning_I2V-A14B-4steps-lora_HIGH_fp16": {
+        "name": "Wan2.2-Lightning_I2V-A14B-4steps-lora_HIGH_fp16.safetensors",
+        "url": ""
+      },
+      "lightx2v_T2V_14B_cfg_step_distill_v2_lora_rank64_bf16": {
+        "name": "lightx2v_T2V_14B_cfg_step_distill_v2_lora_rank64_bf16.safetensors",
+        "url": ""
+      },
+      "explode_30_epochs": {
+        "name": "explode_30_epochs.safetensors",
+        "url": ""
+      },
+      "detailz-wan": {
+        "name": "detailz-wan.safetensors",
+        "url": ""
+      },
+      "Wan2.2-T2V-A14B-4steps-lora-HIGH-rank64-Seko-V2.0": {
+        "name": "Wan2.2-T2V-A14B-4steps-lora-HIGH-rank64-Seko-V2.0.safetensors",
+        "url": ""
+      },
+      "Wan2.2-T2V-A14B-4steps-lora-LOW-rank64-Seko-V2.0": {
+        "name": "Wan2.2-T2V-A14B-4steps-lora-LOW-rank64-Seko-V2.0.safetensors",
+        "url": ""
+      },
+      "251018_MICKMUMPITZ_QWEN-EDIT_360_03": {
+        "name": "251018_MICKMUMPITZ_QWEN-EDIT_360_03.safetensors",
+        "url": ""
+      },
+      "Qwen-Image-Lightning-4steps-V2.0-bf16": {
+        "name": "Qwen-Image-Lightning-4steps-V2.0-bf16.safetensors",
+        "url": ""
+      },
+      "ltx-2-19b-lora-camera-control-dolly-left": {
+        "name": "ltx-2-19b-lora-camera-control-dolly-left.safetensors",
+        "url": ""
+      },
+      "ltx-2-19b-distilled-lora-384": {
+        "name": "ltx-2-19b-distilled-lora-384.safetensors",
+        "url": ""
+      }
+    },
+    "controlnet": {},
+    "upscale_models": {
+      "ESRGAN_4x": {
+        "name": "ESRGAN_4x.pth",
+        "url": ""
+      },
+      "4xBHI_realplksr_dysample_real": {
+        "name": "4xBHI_realplksr_dysample_real.pth",
+        "url": ""
+      },
+      "hunyuanvideo1.5_1080p_sr_distilled_fp16": {
+        "name": "hunyuanvideo1.5_1080p_sr_distilled_fp16.safetensors",
+        "url": ""
+      },
+      "hunyuanvideo15_latent_upsampler_1080p": {
+        "name": "hunyuanvideo15_latent_upsampler_1080p.safetensors",
+        "url": ""
+      },
+      "4xNomos2_realplksr_dysample": {
+        "name": "4xNomos2_realplksr_dysample.safetensors",
+        "url": ""
+      }
+    },
+    "clip": {
+      "clip_l": {
+        "name": "clip_l.safetensors",
+        "url": ""
+      }
+    },
+    "clip_vision": {
+      "clip_vision_h": {
+        "name": "clip_vision_h.safetensors",
+        "url": ""
+      },
+      "sigclip_vision_patch14_384": {
+        "name": "sigclip_vision_patch14_384.safetensors",
+        "url": ""
+      }
+    },
+    "embeddings": {},
+    "hypernetworks": {},
+    "unet": {},
+    "text_encoders": {
+      "Qwen_3_4b.safetensors": {
+        "name": "Qwen_3_4b.safetensors",
+        "url": "https://huggingface.co/Comfy-Org/z_image_turbo/resolve/main/split_files/text_encoders/qwen_3_4b.safetensors"
+      },
+      "Qwen2.5-VL-7B-Instruct-fp8_scaled.safetensors": {
+        "name": "Qwen2.5-VL-7B-Instruct-fp8_scaled.safetensors",
+        "url": "https://huggingface.co/Comfy-Org/Qwen-Image_ComfyUI/resolve/main/split_files/text_encoders/qwen_2.5_vl_7b_fp8_scaled.safetensors"
+      },
+      "umt5-xxl-enc-fp8_e4m3fn_scaled.safetensors": {
+        "name": "umt5-xxl-enc-fp8_e4m3fn_scaled.safetensors",
+        "url": "https://huggingface.co/Kijai/WanVideo_comfy/resolve/main/umt5-xxl-enc-fp8_e4m3fn.safetensors"
+      },
+      "umt5-xxl-fp8_e4m3fn_scaled.safetensors": {
+        "name": "umt5-xxl-fp8_e4m3fn_scaled.safetensors",
+        "url": "https://huggingface.co/Comfy-Org/Wan_2.1_ComfyUI_repackaged/resolve/main/split_files/text_encoders/umt5_xxl_fp8_e4m3fn_scaled.safetensors"
+      },
+      "umt5-xxl-enc-bf16.safetensors": {
+        "name": "umt5-xxl-enc-bf16.safetensors",
+        "url": "https://huggingface.co/Kijai/WanVideo_comfy/resolve/main/umt5-xxl-enc-bf16.safetensors"
+      },
+      "byt5_small_glyphxl_fp16": {
+        "name": "byt5_small_glyphxl_fp16.safetensors",
+        "url": ""
+      },
+      "gemma_3_12B_it": {
+        "name": "gemma_3_12B_it.safetensors",
+        "url": ""
+      },
+      "gemma_3_12B_it_fp8_e4m3fn": {
+        "name": "gemma_3_12B_it_fp8_e4m3fn.safetensors",
+        "url": ""
+      }
+    },
+    "diffusion_models": {
+      "Z_image_turbo_fp8.safetensors": {
+        "name": "Z_image_turbo_fp8.safetensors",
+        "url": "https://huggingface.co/Kijai/Z-Image_comfy_fp8_scaled/resolve/main/z-image-turbo_fp8_scaled_e4m3fn_KJ.safetensors"
+      },
+      "Qwen_image_edit_fp8_e4m3fn.safetensors": {
+        "name": "Qwen_image_edit_fp8_e4m3fn.safetensors",
+        "url": "https://huggingface.co/Comfy-Org/Qwen-Image-Edit_ComfyUI/resolve/main/split_files/diffusion_models/qwen_image_edit_fp8_e4m3fn.safetensors"
+      },
+      "Wan2.1-Fun-V1.1-1.3B-Control-Camera.safetensors": {
+        "name": "Wan2.1-Fun-V1.1-1.3B-Control-Camera.safetensors",
+        "url": "https://huggingface.co/alibaba-pai/Wan2.1-Fun-V1.1-1.3B-Control-Camera/resolve/main/diffusion_pytorch_model.safetensors"
+      },
+      "Wan2_1-FLF2V-14B-720P_fp8_e4m3fn": {
+        "name": "Wan2_1-FLF2V-14B-720P_fp8_e4m3fn.safetensors",
+        "url": ""
+      },
+      "Wan2_1-T2V-1_3B_bf16": {
+        "name": "Wan2_1-T2V-1_3B_bf16.safetensors",
+        "url": ""
+      },
+      "flux1-dev-fp8": {
+        "name": "flux1-dev-fp8.safetensors",
+        "url": ""
+      },
+      "flux1-schnell": {
+        "name": "flux1-schnell.safetensors",
+        "url": ""
+      },
+      "flux1-schnell-fp8": {
+        "name": "flux1-schnell-fp8.safetensors",
+        "url": ""
+      },
+      "hunyuanvideo1.5_480p_i2v_step_distilled_fp8_scaled": {
+        "name": "hunyuanvideo1.5_480p_i2v_step_distilled_fp8_scaled.safetensors",
+        "url": ""
+      },
+      "hunyuanvideo1.5_1080p_sr_distilled_fp16": {
+        "name": "hunyuanvideo1.5_1080p_sr_distilled_fp16.safetensors",
+        "url": ""
+      },
+      "hunyuanvideo1.5_480p_i2v_cfg_distilled_fp8_scaled": {
+        "name": "hunyuanvideo1.5_480p_i2v_cfg_distilled_fp8_scaled.safetensors",
+        "url": ""
+      },
+      "hunyuanvideo1.5_720p_i2v_cfg_distilled_fp8_scaled": {
+        "name": "hunyuanvideo1.5_720p_i2v_cfg_distilled_fp8_scaled.safetensors",
+        "url": ""
+      },
+      "Wan2_2-TI2V-5B-Turbo_fp16": {
+        "name": "Wan2_2-TI2V-5B-Turbo_fp16.safetensors",
+        "url": ""
+      },
+      "Wan2_2-TI2V-5B-FastWanFullAttn_bf16": {
+        "name": "Wan2_2-TI2V-5B-FastWanFullAttn_bf16.safetensors",
+        "url": ""
+      },
+      "Wan21-OneToAllAnimation_1_3B_v2_fp16": {
+        "name": "Wan21-OneToAllAnimation_1_3B_v2_fp16.safetensors",
+        "url": ""
+      },
+      "Phantom-Wan-1_3B_fp16": {
+        "name": "Phantom-Wan-1_3B_fp16.safetensors",
+        "url": ""
+      },
+      "Wan2_1-T2V-1_3B_fp32": {
+        "name": "Wan2_1-T2V-1_3B_fp32.safetensors",
+        "url": ""
+      },
+      "Wan2_1_VACE_1_3B_preview_bf16": {
+        "name": "Wan2_1_VACE_1_3B_preview_bf16.safetensors",
+        "url": ""
+      },
+      "Wan2_2_Fun_VACE_module_A14B_HIGH_bf16": {
+        "name": "Wan2_2_Fun_VACE_module_A14B_HIGH_bf16.safetensors",
+        "url": ""
+      },
+      "Wan2_2_Fun_VACE_module_A14B_LOW_bf16": {
+        "name": "Wan2_2_Fun_VACE_module_A14B_LOW_bf16.safetensors",
+        "url": ""
+      },
+      "Wan2_1-T2V-1_3B_fp16": {
+        "name": "Wan2_1-T2V-1_3B_fp16.safetensors",
+        "url": ""
+      },
+      "MelBandRoFormer_vae_fp16.safetensors": {
+        "name": "MelBandRoFormer_fp32.safetensors",
+        "url": "https://huggingface.co/Kijai/MelBandRoFormer_comfy/resolve/main/MelBandRoformer_fp32.safetensors?download=true"
+      }
+    },
+    "audio_encoders": {},
+    "gligen": {},
+    "latent_upscale_models": {
+      "ltx-2-spatial-upscaler-x2-1.0": {
+        "name": "ltx-2-spatial-upscaler-x2-1.0.safetensors",
+        "url": ""
+      }
+    },
+    "photomaker": {},
+    "style_models": {},
+    "vae_approx": {}
+  }
+}

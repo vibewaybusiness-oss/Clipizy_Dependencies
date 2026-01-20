@@ -1,0 +1,159 @@
+{
+  "mood_keywords": {
+    "reflective": [
+      "think", "wonder", "question", "search", "meaning", "purpose", "why", "ponder",
+      "contemplate", "consider", "reflect", "meditate", "philosophy", "deep", "thought",
+      "analyze", "examine", "introspect", "soul", "mind", "consciousness"
+    ],
+    "energetic": [
+      "go", "move", "run", "jump", "dance", "party", "wild", "fire", "pump", "beat",
+      "explode", "burst", "rush", "speed", "fast", "intense", "power", "force", "drive",
+      "thrill", "excite", "adrenaline", "boost", "surge", "vibrant", "lively", "dynamic"
+    ],
+    "melancholic": [
+      "sad", "lonely", "empty", "void", "lost", "pain", "tears", "cry", "hurt",
+      "broken", "sorrow", "grief", "despair", "dark", "bleak", "hollow", "numb",
+      "depressed", "down", "low", "misery", "anguish", "suffering", "ache", "wound"
+    ],
+    "uplifting": [
+      "rise", "hope", "light", "shine", "better", "free", "win", "victory", "triumph",
+      "inspire", "motivate", "encourage", "strength", "courage", "brave", "overcome",
+      "success", "achieve", "dream", "believe", "faith", "optimistic", "positive", "bright",
+      "sunshine", "glow", "radiant", "empower", "lift", "soar", "ascend"
+    ],
+    "romantic": [
+      "love", "heart", "kiss", "touch", "together", "forever", "baby", "darling",
+      "sweetheart", "beloved", "adore", "cherish", "passion", "desire", "affection",
+      "tender", "intimate", "devotion", "soulmate", "romance", "courtship", "flame",
+      "embrace", "hold", "caress", "yearn", "longing", "devoted", "lover"
+    ],
+    "aggressive": [
+      "fight", "war", "kill", "hate", "anger", "rage", "destroy", "attack",
+      "violence", "brutal", "fierce", "savage", "hostile", "threat", "menace",
+      "combat", "battle", "conflict", "strike", "assault", "fury", "wrath",
+      "vengeance", "revenge", "hostile", "violent", "brutal", "merciless"
+    ],
+    "peaceful": [
+      "calm", "quiet", "still", "peace", "serene", "gentle", "soft", "tranquil",
+      "relax", "rest", "ease", "soothe", "mellow", "smooth", "harmony", "balance",
+      "zen", "meditation", "mindful", "placid", "composed", "collected", "centered",
+      "bliss", "nirvana", "solitude", "silence", "whisper", "hush", "lull"
+    ],
+    "nostalgic": [
+      "remember", "past", "old", "times", "memories", "yesterday", "back", "nostalgia",
+      "reminisce", "recollect", "recall", "vintage", "retro", "classic", "antique",
+      "heritage", "legacy", "tradition", "history", "ancestral", "bygone", "former",
+      "childhood", "youth", "teenage", "school", "home", "hometown", "roots", "days gone",
+      "once", "used to", "remember when", "back then", "old days", "good old", "flashback"
+    ],
+    "mysterious": [
+      "secret", "hidden", "shadow", "dark", "unknown", "mystery", "enigma", "puzzle",
+      "whisper", "silence", "quiet", "unseen", "invisible", "veil", "mask", "disguise",
+      "conceal", "obscure", "cryptic", "occult", "esoteric", "arcane", "strange", "weird"
+    ],
+    "triumphant": [
+      "victory", "win", "champion", "conquer", "defeat", "beat", "overcome", "triumph",
+      "success", "achieve", "accomplish", "master", "dominate", "prevail", "excel",
+      "excellence", "glory", "honor", "pride", "proud", "celebration", "cheer", "applause"
+    ],
+    "dreamy": [
+      "dream", "fantasy", "imagine", "wish", "hope", "vision", "illusion", "mirage",
+      "ethereal", "float", "drift", "surreal", "magical", "enchanted", "spell", "charm",
+      "wonder", "marvel", "awe", "mystical", "transcendent", "otherworldly", "celestial"
+    ]
+  },
+  "theme_keywords": {
+    "love and relationships": [
+      "love", "heart", "together", "relationship", "partner", "kiss", "romance",
+      "beloved", "sweetheart", "dating", "marriage", "wedding", "couple",
+      "affection", "passion", "desire", "crush", "infatuation", "devotion",
+      "soulmate", "companion", "lover", "darling", "honey", "dear", "adore"
+    ],
+    "struggle and perseverance": [
+      "fight", "struggle", "keep", "push", "never", "stand", "rise", "overcome",
+      "battle", "war", "conflict", "resist", "endure", "survive", "persist",
+      "determined", "resilient", "tough", "strong", "courage", "brave", "fearless",
+      "challenge", "obstacle", "hardship", "adversity", "trial", "test", "triumph"
+    ],
+    "identity and self-discovery": [
+      "who", "am i", "myself", "identity", "find", "discover", "real", "true self",
+      "authentic", "genuine", "soul", "essence", "core", "being", "person",
+      "individual", "unique", "original", "true", "honest", "sincere", "real me",
+      "self", "ego", "persona", "character", "nature", "spirit", "inner"
+    ],
+    "social commentary": [
+      "world", "society", "people", "system", "change", "wrong", "right", "politics",
+      "government", "power", "authority", "corruption", "justice", "inequality", "class",
+      "wealth", "poverty", "rich", "poor", "elite", "common", "mass", "public", "community",
+      "culture", "tradition", "modern", "progress", "reform", "revolution", "movement"
+    ],
+    "celebration and joy": [
+      "party", "celebrate", "happy", "joy", "fun", "dance", "good time", "festival",
+      "cheer", "rejoice", "merry", "jolly", "glee", "delight", "bliss", "ecstasy",
+      "festivity", "carnival", "gathering", "reunion", "feast", "banquet", "ceremony",
+      "victory", "success", "achievement", "accomplishment", "milestone", "triumph"
+    ],
+    "loss and grief": [
+      "gone", "miss", "death", "end", "goodbye", "lose", "pain", "mourn",
+      "farewell", "depart", "leave", "absence", "void", "empty", "hollow", "missing",
+      "grief", "sorrow", "sadness", "tears", "weep", "cry", "lament", "regret", "remorse",
+      "bereavement", "funeral", "grave", "cemetery", "memorial", "tribute", "honor"
+    ],
+    "freedom and rebellion": [
+      "free", "break", "rebel", "against", "escape", "run", "away", "liberation",
+      "independence", "autonomy", "liberty", "release", "unleash", "unbound", "loose",
+      "revolt", "revolution", "uprising", "resistance", "defiance", "oppose", "reject",
+      "break free", "break away", "break out", "flee", "freedom", "emancipation"
+    ],
+    "nature and environment": [
+      "sky", "ocean", "mountain", "tree", "wind", "earth", "nature", "forest",
+      "river", "lake", "sea", "beach", "desert", "valley", "hill", "peak", "summit",
+      "sun", "moon", "star", "cloud", "rain", "snow", "storm", "thunder", "lightning",
+      "flower", "grass", "leaf", "branch", "root", "seed", "grow", "bloom", "wildlife"
+    ],
+    "spiritual and existential": [
+      "soul", "spirit", "god", "faith", "believe", "purpose", "meaning", "divine",
+      "sacred", "holy", "blessed", "prayer", "worship", "devotion", "religion",
+      "heaven", "hell", "angel", "demon", "eternal", "immortal", "transcend",
+      "enlightenment", "awakening", "consciousness", "karma", "destiny", "fate"
+    ],
+    "urban life": [
+      "city", "street", "block", "hood", "urban", "concrete", "asphalt", "metropolis",
+      "downtown", "suburb", "neighborhood", "district", "alley", "avenue", "boulevard",
+      "skyscraper", "building", "apartment", "condo", "traffic", "bus", "subway", "metro",
+      "nightlife", "club", "bar", "restaurant", "cafe", "shop", "store", "market", "crowd",
+      "pavement", "sidewalk", "corner", "intersection", "highway", "bridge", "tunnel",
+      "parking", "garage", "elevator", "stairway", "rooftop", "balcony", "window"
+    ],
+    "work and ambition": [
+      "work", "job", "career", "boss", "office", "money", "cash", "dollar", "pay",
+      "salary", "wage", "earn", "hustle", "grind", "business", "company",
+      "success", "ambition", "goal", "dream", "aspire", "achieve", "strive", "reach",
+      "climb", "ladder", "promotion", "rise", "top", "peak", "summit", "excel"
+    ],
+    "family and home": [
+      "family", "mother", "father", "mom", "dad", "parent", "sister", "brother",
+      "son", "daughter", "child", "children", "home", "house", "kitchen", "bedroom",
+      "dinner", "table", "relative", "uncle", "aunt", "cousin", "grandma",
+      "grandpa", "grandmother", "grandfather", "roots", "heritage", "lineage"
+    ],
+    "travel and adventure": [
+      "travel", "journey", "trip", "road", "highway", "drive", "fly", "plane",
+      "train", "bus", "car", "destination", "adventure", "explore", "discover",
+      "wander", "roam", "nomad", "voyage", "expedition", "safari", "cruise",
+      "vacation", "holiday", "getaway", "escape", "away", "far", "distant"
+    ],
+    "night and darkness": [
+      "night", "dark", "midnight", "evening", "dusk", "dawn", "moon", "star",
+      "shadow", "shade", "black", "dim", "gloom", "twilight", "sunset", "sunrise",
+      "nocturnal", "late", "after dark", "bedtime", "sleep", "dream", "rest"
+    ],
+    "money and wealth": [
+      "money", "cash", "dollar", "rich", "wealth", "fortune", "gold", "diamond",
+      "luxury", "expensive", "afford", "buy", "purchase", "spend", "save", "invest",
+      "bank", "account", "credit", "debit", "bills", "pay", "salary", "income",
+      "million", "billion", "broke", "poor", "poverty", "struggle", "hustle"
+    ]
+  }
+}
+
